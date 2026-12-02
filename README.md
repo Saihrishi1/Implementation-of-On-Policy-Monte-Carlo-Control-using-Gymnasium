@@ -252,11 +252,12 @@ env.close()
 
 ## Output
 
-<img width="366" height="583" alt="image" src="https://github.com/user-attachments/assets/518fd87d-bcd4-43fa-8a90-5006874aff62" />
+<img width="375" height="577" alt="image" src="https://github.com/user-attachments/assets/55792217-2558-4073-9832-61fbbccad2db" />
 <br>
-<img width="557" height="240" alt="image" src="https://github.com/user-attachments/assets/74904a23-ca29-4c7a-b516-1e41f51637e8" />
+<img width="518" height="220" alt="image" src="https://github.com/user-attachments/assets/76354719-5b4a-4e2e-9861-4459931046b8" />
 <br>
-<img width="1002" height="650" alt="image" src="https://github.com/user-attachments/assets/a209755d-d63f-4af1-8fce-d0edddf51cf4" />
+<img width="1045" height="602" alt="image" src="https://github.com/user-attachments/assets/561a253f-c16a-4d80-b236-745ef8ec250e" />
+
 
 ---
 
